@@ -1,0 +1,167 @@
+/* Nodecode AI - e107 v2.x Admin Styles (Dark & Light Admin Theme Safe) */
+.nc-ai-hidden {
+	display: none !important;
+}
+
+.nc-ai-workbench {
+	max-width: 920px;
+	background: transparent;
+	border: 1px solid rgba(128, 128, 128, 0.28);
+	border-radius: 6px;
+	padding: 20px;
+}
+
+.nc-ai-header {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.nc-ai-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	font-size: 12px;
+	border-radius: 4px;
+	background: rgba(128, 128, 128, 0.14);
+	border: 1px solid rgba(128, 128, 128, 0.3);
+	color: inherit;
+}
+
+.nc-ai-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin-top: 12px;
+	margin-bottom: 12px;
+}
+
+.nc-ai-status {
+	font-size: 13px;
+	opacity: 0.85;
+}
+
+.nc-ai-status-ok {
+	color: #3fb950;
+	font-weight: 600;
+	opacity: 1;
+}
+
+.nc-ai-status-err {
+	color: #f85149;
+	font-weight: 600;
+	opacity: 1;
+}
+
+.nc-ai-output-wrap {
+	margin-top: 16px;
+}
+
+.nc-ai-seo-box {
+	margin-top: 10px;
+	padding: 12px;
+	background: rgba(128, 128, 128, 0.1);
+	border: 1px solid rgba(128, 128, 128, 0.3);
+	border-radius: 4px;
+	font-size: 13px;
+}
+
+.nc-ai-editor-bar {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 10px 0;
+}
+
+.nc-ai-trigger-btn {
+	background: #ff6b2b;
+	color: #ffffff;
+	border: 1px solid #e5591c;
+	border-radius: 4px;
+	padding: 6px 12px;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.nc-ai-trigger-btn:hover {
+	background: #e5591c;
+	color: #ffffff;
+}
+
+.nc-ai-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(15, 23, 42, 0.65);
+	z-index: 10500;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+}
+
+.nc-ai-modal {
+	width: 100%;
+	max-width: 720px;
+	max-height: 90vh;
+	overflow-y: auto;
+	background: #ffffff;
+	color: #1f2328;
+	border-radius: 8px;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+	padding: 20px;
+}
+
+.nc-ai-modal label,
+.nc-ai-modal h4 {
+	color: #1f2328;
+}
+
+.nc-ai-modal .form-control {
+	background: #ffffff;
+	color: #1f2328;
+	border: 1px solid #d0d7de;
+	height: auto;
+	min-height: 36px;
+}
+
+.nc-ai-modal .form-control::placeholder {
+	color: #6e7781;
+}
+
+.nc-ai-modal .nc-ai-status {
+	color: #57606a;
+}
+
+.nc-ai-modal .nc-ai-status-ok {
+	color: #1a7f37;
+}
+
+.nc-ai-modal .nc-ai-status-err {
+	color: #cf222e;
+}
+
+.nc-ai-modal-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-bottom: 1px solid #e5e7eb;
+	padding-bottom: 10px;
+	margin-bottom: 14px;
+}
+
+.nc-ai-modal-head h4 {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 600;
+}
+
+.nc-ai-modal-close {
+	background: transparent;
+	border: none;
+	font-size: 22px;
+	line-height: 1;
+	cursor: pointer;
+	color: #57606a;
+}

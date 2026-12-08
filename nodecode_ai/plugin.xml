@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e107Plugin name="Nodecode AI" lan="LAN_PLUGIN_NODECODE_AI_NAME" version="1.0.0" date="2026-12-08" compatibility="2.0" installRequired="true">
+	<author name="Foresight Labs" url="https://nodecode.ai/" email="hi+ops@nodecode.ai" />
+	<summary lan="LAN_PLUGIN_NODECODE_AI_SUMM">AI writing, editing, and SEO metadata assistant for e107 v2.x powered by Nodecode Cyber v1 (https://nodecode.ai/).</summary>
+	<description lan="LAN_PLUGIN_NODECODE_AI_DESC">Admin writing workbench and editor assistant for e107 v2.x powered by Nodecode Cyber v1 (https://api.nodecode.ai/v1). Draft articles, proofread, expand, summarize, run custom prompts, and generate SEO meta descriptions and keywords directly in the News and Custom Pages editors or the standalone workbench. Pure PHP with zero external dependencies, admin-only access controls, e107 CSRF protection, write-only API key storage, and zero prompt logging.</description>
+	<keywords>
+		<word>ai</word>
+		<word>writing</word>
+		<word>seo</word>
+		<word>editor</word>
+		<word>cyber</word>
+		<word>llm</word>
+		<word>nodecode</word>
+	</keywords>
+	<category>content</category>
+	<copyright>Copyright (c) 2026 Foresight Labs</copyright>
+	<license>MIT</license>
+	<adminLinks>
+		<link url="admin_config.php" description="LAN_PLUGIN_NODECODE_AI_CONFIGURE" icon="images/icon_32.png" iconSmall="images/icon_16.png" icon128="images/icon_128.png" primary="true">LAN_PLUGIN_NODECODE_AI_NAME</link>
+	</adminLinks>
+	<pluginPrefs>
+		<pref name="api_key"></pref>
+		<pref name="model">nodecode-cyber-v1</pref>
+		<pref name="max_tokens">1200</pref>
+		<pref name="temperature">0.3</pref>
+		<pref name="system_prompt"></pref>
+		<pref name="enable_editor_helper">1</pref>
+	</pluginPrefs>
+	<addons>
+		<addon name="e_header" enabled="true" />
+	</addons>
+</e107Plugin>
